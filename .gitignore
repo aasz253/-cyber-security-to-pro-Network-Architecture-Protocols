@@ -1,4 +1,5 @@
 *.log
 *.pcap
 *.tmp
-.vscode/gitsecrets
+.vscode/
+gitsecrets
