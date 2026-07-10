@@ -1,6 +1,18 @@
 # 🐧 Linux Cyber Security Mastery Journey
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="Hacking Animation" width="600">
+</p>
+
 > *"The quieter you become, the more you can hear." — Kali Linux Philosophy*
+
+## 📸 My Lab Setup
+
+<p align="center">
+  <img src="Screenshot_2026-07-10_08_13_51.png" alt="My Kali Linux Lab" width="700">
+</p>
+
+---
 
 ## 📌 Overview
 
